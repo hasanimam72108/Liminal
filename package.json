@@ -1,0 +1,29 @@
+{
+  "name": "liminal-archive",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Liminal: an immersive archive of disappearing places.",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "archive",
+    "interactive",
+    "react",
+    "design"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.5",
+    "vite": "^8.2.1"
+  }
+}
